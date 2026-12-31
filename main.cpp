@@ -29,9 +29,8 @@ int main(){
 
     //3.draw
     BeginDrawing();
-    ClearBackground(green);
     DrawCircle(ballX, ballY, 20, WHITE);
-    
+    ClearBackground(green);
     EndDrawing();
     }
 
